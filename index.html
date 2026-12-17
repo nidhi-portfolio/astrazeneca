@@ -227,7 +227,7 @@ footer{background:var(--deep);color:#d8b9cc;font-size:13.5px;text-align:center;p
 <section class="band tint" id="numbers"><div class="wrap">
 <p class="kick">From the record</p>
 <h2>Four numbers behind the method</h2>
-<p class="lede">Find the pattern in the data, design the fix with the people who own it, then check that it held.</p>
+<p class="lede">My HR version of following the science: find the pattern in the data, design the fix with the people who own it, then check that it held.</p>
 <div class="rings" id="rings"></div>
 </div></section>
 
@@ -248,7 +248,7 @@ footer{background:var(--deep);color:#d8b9cc;font-size:13.5px;text-align:center;p
 <section class="band" id="habits"><div class="wrap">
 <p class="kick">How I work</p>
 <h2>Six working habits</h2>
-<p class="lede">What a leader working with me would see in the first month.</p>
+<p class="lede">What a leader working with me would see in the first month. The first three are what doing the right thing looks like in a formal process.</p>
 <div class="habits" id="habitGrid"></div>
 </div></section>
 
@@ -280,7 +280,7 @@ footer{background:var(--deep);color:#d8b9cc;font-size:13.5px;text-align:center;p
 <p class="kick">Questions</p>
 <h2>Questions you may have</h2>
 <details open><summary>Why AstraZeneca?</summary>
-<p>This role partners International's leaders across many markets from Dubai, and connects what they decide with what happens in each country. That is the work I do today on a smaller scale: one standard, applied from India in five countries with different laws.</p></details>
+<p>International now brings in more than a quarter of AstraZeneca's revenue, across China, Asia, Eurasia, the Middle East and Africa, Latin America and Australia and New Zealand. This role partners the leaders above those markets from Dubai, home to AstraZeneca's Gulf head office, and connects what they decide with what happens in each country. That is the work I do today on a smaller scale: one standard, applied from India in five countries with different laws. The clinical trials planned with Abu Dhabi's health department show how much of that future is being built in the UAE.</p></details>
 <details><summary>What will I bring with me?</summary><ul>
 <li>Talent and succession: talent reviews, succession planning and preparing candidates for an internal promotion panel.</li>
 <li>Organisation design: career paths, job levels and pay ranges built from market data, and advice on manager spans.</li>
@@ -298,7 +298,7 @@ footer{background:var(--deep);color:#d8b9cc;font-size:13.5px;text-align:center;p
 
 <section class="close"><div class="wrap">
 <h2>One fair standard, in every market.</h2>
-<p>I would welcome the chance to bring it to AstraZeneca's International teams.</p>
+<p>I would welcome the chance to bring it to AstraZeneca's International teams, from Dubai Science Park.</p>
 <div class="contact"><a href="mailto:nidhikshah64@gmail.com">nidhikshah64@gmail.com</a><span>+91 76987 69150</span><a href="https://www.linkedin.com/in/nidhishah610">linkedin.com/in/nidhishah610</a></div>
 </div></section>
 </main>
@@ -322,7 +322,7 @@ const stops=[
  ["West Midlands, UK · 2023","Hired to learn, then to run a region","In 2023 I moved to the UK with no UK qualification and no UK experience. After two and a half months of rejections, Verisure hired me as Junior HR Business Partner, knowing I still had UK employment law to learn. The principles were familiar, and I learned the specifics quickly. Within a couple of months I was running a region on my own."],
  ["London, UK · 2024 to 2025","Promoted, and offered sponsorship","Promotion to HR Business Partner for London followed at the end of 2024, partnering branch, area and national leaders. Verisure offered to sponsor me to stay in the UK, and my manager was preparing me to take on Scotland. Family commitments took me back to India in 2025."],
  ["Vadodara, India · 2026 to now","Five countries, one desk","At Rangam Infotech I support employees in India, the UK, the US, Canada and Puerto Rico, and partner our EVP, my director and department heads. Here the seat at the table had to be earned, through documented meetings, career paths and a case tracker the leadership now reads."],
- ["Dubai · Next","Where I want to build","Dubai is where I want to build my career for the long term. It is a multicultural hub, and a multi-country remit is everyday work there."]];
+ ["Dubai · Next","Where I want to build","Dubai is where I want to build my career for the long term. It is a multicultural hub, and a multi-country remit is everyday work there: AstraZeneca runs the Gulf from Dubai, with offices in Abu Dhabi, Kuwait, Bahrain, Qatar and Oman."]];
 $("#stops").innerHTML=stops.map((s,i)=>`<div class="stop" data-i="${i}"><div class="when">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join("");
 const side=[["Rajkot and Ahmedabad","BBA and PGDM in HR"],["Surat and Rajkot","HR Recruiter"],["West Midlands, UK","Junior HR Business Partner"],["London, UK","HR Business Partner"],["Vadodara, India","HR Business Partner, five countries"],["Dubai","Next"]];
 $("#sideList").innerHTML=side.map((s,i)=>`<li data-i="${i}"><span><b>${s[0]}</b>${s[1]}</span></li>`).join("");
@@ -337,6 +337,7 @@ $("#rings").innerHTML=rings.map((r,i)=>`<div class="ring"><svg viewBox="0 0 140 
 
 const brief=[
  ["Partnering senior business leaders","An EVP, my director, department heads and VPs at Rangam; branch, area, regional and national leaders at Verisure.","Story","Strong"],
+ ["Business priorities into people plans","Reviewed each region against what the business needed next, such as two more coaches or another manager as a region grew, and planned succession to match.","Case 1","Strong"],
  ["Talent and succession","Talent reviews, succession planning and the internal promotion programme in two regions.","Case 1","Strong"],
  ["Career paths and job levels","Career paths and pay ranges designed from market data, and advice on how many managers a team needs.","Case 2","Strong"],
  ["People analytics","A live case dashboard for leadership, and review-cycle data turned into manager action.","Case 3, Tracker","Strong"],
@@ -381,8 +382,8 @@ const habits=[["Every case","Document everything","Word for word, with dates, at
  ["Each new law","Learn a rule three ways","Read the law, watch a short explainer, then test myself with a quiz until I am sure of it."]];
 $("#habitGrid").innerHTML=habits.map(h=>`<div class="habit" tabindex="0"><div class="when">${h[0]}</div><h3>${h[1]}</h3><p>${h[2]}</p></div>`).join("");
 
-const steps=[["Before day one","Learn International's markets and the structure above them, and start on UAE employment law."],
- ["Month 1: the leaders and their teams","Meet the leaders I partner, the Area and market HR teams and the centres of expertise. Learn each leader's priorities and how they want people decisions made."],
+const steps=[["Before day one","Learn how International is organised, from Areas down to markets, read the latest results by region, and start on UAE employment law."],
+ ["Month 1: the leaders and their teams","Meet the leaders I partner, then the HR teams I will work through: Area and market HR, the Global HR Business Partners, the Centres of Expertise and HR Services. Learn each leader's priorities and how they want people decisions made."],
  ["Month 2: critical roles","Map the critical roles in my area, who could step into each and what is missing. Set a data baseline the leaders agree with."],
  ["Month 3: build","Adapt my tracker so every people move, case and succession action in my area sits in one record the leaders can read."]];
 $("#steps").innerHTML=steps.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
